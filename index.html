@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      // Safe window.fetch getter/setter shim to prevent "Cannot set property fetch of #<Window> which has only a getter"
+      (function() {
+        try {
+          var originalFetch = window.fetch;
+          var fetchInstance = function() {
+            return (originalFetch || window.fetch).apply(this, arguments);
+          };
+          Object.defineProperty(window, 'fetch', {
+            get: function() {
+              return originalFetch || fetchInstance;
+            },
+            set: function(val) {
+              originalFetch = val;
+            },
+            configurable: true,
+            enumerable: true
+          });
+        } catch (e) {
+          // Graceful fallback
+        }
+      })();
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Noman IT Park | Digital Marketing & YouTube Growth Agency</title>
+    <meta name="description" content="Noman IT Park is a digital marketing agency specializing in YouTube SEO, channel growth, Google Ads, Meta Ads, social media marketing, and online brand scaling." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <meta property="og:title" content="Noman IT Park | Digital Marketing & YouTube Growth Agency" />
+    <meta property="og:description" content="Helping creators and businesses scale through YouTube SEO, Google Ads, Meta Ads, and full-funnel digital marketing." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="og:image" content="/images/noman-it-park-event-2.jpg" />
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"Organization","name":"Noman IT Park","description":"Digital marketing agency specializing in YouTube SEO, channel growth, Google Ads, Meta Ads, and social media marketing.","email":"smnomanitpark@gmail.com","telephone":"+8801303474946"}
+    </script>
+  </head>
+  <body class="bg-[#020408] text-slate-100 font-sans antialiased selection:bg-cyan-500/30 selection:text-cyan-200 overflow-x-hidden min-h-screen">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

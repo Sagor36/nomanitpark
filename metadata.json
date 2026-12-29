@@ -1,0 +1,8 @@
+{
+  "name": "Noman IT Park",
+  "description": "Modern, premium digital marketing agency website for Noman IT Park, specializing in YouTube SEO, channel growth, Google Ads, Meta Ads, and brand marketing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
